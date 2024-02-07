@@ -129,7 +129,7 @@ public class DefaultRoleService implements RoleService {
                 return Flux.fromIterable(dependencies)
                     .filter(dep -> !visited.contains(dep))
                     .collect(Collectors.<String>toSet())
-                    .flatMapMany(deps -> listRoles(deps, additionalPredicate));
+                    .flatMapMany(deps -> listRoles((Set<String>) deps, additionalPredicate));
             })
             .concatWith(Flux.defer(() -> listAggregatedRoles(visited, additionalPredicate)));
     }
