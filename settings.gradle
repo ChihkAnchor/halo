@@ -5,5 +5,5 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'myhalo'
+rootProject.name = 'halo'
 include 'api', 'application', 'platform:application', 'platform:plugin', 'ui'
